@@ -1,0 +1,10 @@
+# dependencies
+/node_modules
+
+# generated files
+/uploads
+
+# dotenv environment variables
+.env
+
+package-lock.json
